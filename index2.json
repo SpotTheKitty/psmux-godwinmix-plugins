@@ -761,13 +761,13 @@
       ],
       "preview": "https://raw.githubusercontent.com/psmux/godwinmix-playout/main/gallery/demo.gif",
       "stars": 1,
-      "downloads": 28,
-      "updated": "2026-12-15T21:51:22Z",
+      "downloads": 40,
+      "updated": "2026-12-17T09:17:47Z",
       "featured": true,
       "mixer": "0.3.13",
       "versions": [
         {
-          "version": "1.1.0",
+          "version": "1.2.0",
           "api": 1,
           "platforms": [
             "linux-x86_64",
